@@ -6,17 +6,17 @@
   --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
-  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --color-error: oklch(72% 0.15 27); --color-success: oklch(76% 0.13 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(99.5% 0.003 150); --color-paper-2: oklch(97% 0.012 150); --color-paper-3: oklch(100% 0 0);
-  --color-ink: oklch(22% 0.03 160); --color-ink-2: oklch(36% 0.03 160); --color-muted: oklch(50% 0.03 160);
-  --color-rule: oklch(91% 0.015 150); --color-rule-2: oklch(80% 0.04 150);
-  --color-accent: oklch(55% 0.15 150); --color-accent-deep: oklch(47% 0.14 150); --color-accent-soft: oklch(95% 0.04 150);
-  --color-accent-ink: oklch(99% 0.01 150); --color-focus: oklch(55% 0.15 150);
-  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif; --font-body: "Onest", ui-sans-serif, sans-serif;
-  --font-outlier: "JetBrains Mono", ui-monospace, monospace;
-  --radius-card: 16px; --radius-pill: 999px; --rule-hair: 1px;
-  --shadow-card: 0 1px 2px oklch(30% 0.03 160 / 0.06), 0 8px 24px -12px oklch(30% 0.05 160 / 0.14); --shadow-lift: 0 2px 4px oklch(30% 0.03 160 / 0.06), 0 22px 40px -18px oklch(40% 0.1 150 / 0.35);
-  --tracking-display: -0.03em; --display-weight: 500;
+  --color-paper: oklch(99.2% 0.002 235); --color-paper-2: oklch(97% 0.005 235); --color-paper-3: oklch(94.5% 0.008 235);
+  --color-ink: oklch(20% 0.02 240); --color-ink-2: oklch(36% 0.018 235); --color-muted: oklch(50% 0.016 235);
+  --color-rule: oklch(90% 0.008 235); --color-rule-2: oklch(78% 0.012 235);
+  --color-accent: oklch(87% 0.19 128); --color-accent-hi: oklch(91% 0.17 128); --color-accent-ink: oklch(20% 0.04 128); --color-accent-text: oklch(48% 0.14 138); --color-focus: oklch(48% 0.14 138);
+  --point-lo: oklch(86% 0.01 235); --point-mid: oklch(58% 0.02 235); --point-hi: oklch(22% 0.02 240);
+  --color-slot: oklch(94.5% 0.008 235);
+  --font-display: "Geologica", ui-sans-serif, system-ui, sans-serif; --font-body: "Geologica", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --tick: 10px;
+  --shadow-card: none;
+  --tracking-display: -0.035em; --display-weight: 300;
 }

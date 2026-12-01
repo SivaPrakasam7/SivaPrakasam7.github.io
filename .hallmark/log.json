@@ -1,0 +1,68 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Feature Ledger",
+  "theme": "vantage",
+  "axes": "light/grotesk-sans/chromatic-lime",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "contact ledger",
+  "imagery": "the portrait as a point cloud",
+  "photos": [
+   "assets/profile.jpg"
+  ],
+  "entry": "point cloud",
+  "fingerprint": "vantage-light",
+  "sections": [
+   "stage hero with point cloud",
+   "skills marquee",
+   "recent work ledger",
+   "commit log",
+   "services",
+   "contact ledger"
+  ],
+  "signature": "the portrait measured as a turning point cloud with a sweep",
+  "waived": [
+   "8",
+   "44c",
+   "79"
+  ],
+  "prompt": "developer portfolio, Vantage on white by request",
+  "date": "2026-12-01"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Bento Grid",
+  "theme": "dose",
+  "axes": "light/grotesk-sans/chromatic-green",
+  "hero": "Poster",
+  "nav": "masthead",
+  "footer": "letter close",
+  "imagery": "photographs",
+  "photos": [
+   "assets/banner.jpg",
+   "assets/profile.jpg"
+  ],
+  "entry": "stack organiser",
+  "fingerprint": "4d9b4f",
+  "sections": [
+   "poster",
+   "stack organiser",
+   "bento recent work",
+   "experience rows",
+   "project ledger",
+   "services trio",
+   "letter close"
+  ],
+  "signature": "the stack as a seven-compartment plastic organiser",
+  "waived": [
+   "8"
+  ],
+  "prompt": "developer portfolio for a full-stack developer, to get hired",
+  "date": "2026-12-01"
+ }
+]

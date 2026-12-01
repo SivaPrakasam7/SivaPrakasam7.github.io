@@ -8,173 +8,249 @@
   <link rel="icon" type="image/png" href="assets/favicon.dde35d00.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500&family=Onest:wght@400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV,SHRP@200..500,0,0..100&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <div class="progress" aria-hidden="true"></div>
-  <header class="nav">
-    <div class="container">
-      <a class="wordmark" href="#top">siva prakasam</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav-bar">
+      <a class="wordmark" href="#top">Siva Prakasam</a>
       <nav class="nav-links" aria-label="Main">
-        <a href="#experience">experience</a>
-        <a href="#recent">projects</a>
-        <a href="#services">services</a>
-        <a href="#contact">contact</a>
-        <a class="btn btn--primary" href="assets/siva-prakasam-resume.pdf" download>get resume</a>
+        <a href="#recent">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <a class="btn btn--small" href="assets/siva-prakasam-resume.pdf" download>Get resume</a>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container">
-        <div>
-          <span class="eyebrow">open to remote work</span>
-          <h1><span class="line"><span>siva</span></span><span class="line"><span>prakasam</span></span></h1>
-          <p class="lead">Full-stack developer with 5+ years in React, TypeScript and Node.js. I take web apps from idea to live deployment and add AI features with LLM APIs.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-head">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-head"><span class="ln"><span>I build and ship</span></span><span class="ln"><span>web apps.</span></span></h1>
+          <p class="lead">Full-stack developer: React, TypeScript, Node.js and AI features, for 5+ years.</p>
           <div class="actions">
-            <a class="btn btn--primary" href="mailto:prakasams22@gmail.com">mail me</a>
-            <a class="btn btn--secondary" href="https://github.com/SivaPrakasam7" target="_blank" rel="noopener">github</a>
-            <a class="btn btn--secondary" href="https://linkedin.com/in/siva-prakasam" target="_blank" rel="noopener">linkedin</a>
+            <a class="btn btn--primary" href="mailto:prakasams22@gmail.com">Mail me</a>
+            <a class="btn btn--line" href="https://github.com/SivaPrakasam7" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn--line" href="https://linkedin.com/in/siva-prakasam" target="_blank" rel="noopener">LinkedIn</a>
           </div>
+          <dl class="readout ticks">
+            <div><dt>Company</dt><dd>Pyramidion Solutions</dd></div>
+            <div><dt>Since</dt><dd class="num">Aug 2021</dd></div>
+            <div><dt>Focus</dt><dd>Full-stack and AI</dd></div>
+          </dl>
         </div>
-        <figure class="stage" style="margin:0">
-          <canvas class="globe" id="globe" aria-hidden="true"></canvas>
-          <div class="portrait" data-slot="portrait" data-alt="Siva Prakasam">
-            <img src="assets/profile.jpg" alt="Portrait of Siva Prakasam" width="1096" height="1600" />
+        <figure class="scan">
+          <div class="frame ticks">
+            <div class="photo" data-slot="portrait" data-alt="Portrait of Siva Prakasam">
+              <img src="assets/profile.jpg" alt="Portrait of Siva Prakasam" width="1096" height="1600" />
+              <span class="sweep" aria-hidden="true" data-keep></span>
+            </div>
           </div>
-          <figcaption class="caption">full-stack developer</figcaption>
+          <div class="callout callout--a"><span class="callout-label">Experience</span><span class="num"><span data-count="5">5</span>+<span class="u">&#8201;years</span></span></div>
+          <div class="callout callout--b"><span class="callout-label">Based in</span><span class="num">Kumbakonam</span></div>
+          <figcaption class="scan-cap"><span>Siva Prakasam, full-stack developer</span></figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="marquee-band" aria-label="Technical skills">
-      <div class="container marquee-bar">
-        <div class="marquee">
-          <div class="track" id="track">
-            <span>react</span><span>vue</span><span>node</span><span>javascript</span><span>typescript</span><span>mysql</span><span>cypress testing</span><span>git actions automation</span><span>linux and server handling</span><span>express</span><span>prisma</span><span>ai and llm apis</span><span aria-hidden="true">react</span><span aria-hidden="true">vue</span><span aria-hidden="true">node</span><span aria-hidden="true">javascript</span><span aria-hidden="true">typescript</span><span aria-hidden="true">mysql</span><span aria-hidden="true">cypress testing</span><span aria-hidden="true">git actions automation</span><span aria-hidden="true">linux and server handling</span><span aria-hidden="true">express</span><span aria-hidden="true">prisma</span><span aria-hidden="true">ai and llm apis</span>
-          </div>
+    <section class="stack" id="skills" aria-label="Skills">
+      <div class="marquee" id="track">
+        <ul class="row">
+          <li>React</li><li>Vue</li><li>Node</li><li>JavaScript</li><li>TypeScript</li><li>MySQL</li><li>Cypress testing</li><li>GitHub Actions automation</li><li>Linux and server handling</li><li>Express</li><li>Prisma</li><li>AI and LLM APIs</li>
+        </ul>
+        <ul class="row" aria-hidden="true">
+          <li>React</li><li>Vue</li><li>Node</li><li>JavaScript</li><li>TypeScript</li><li>MySQL</li><li>Cypress testing</li><li>GitHub Actions automation</li><li>Linux and server handling</li><li>Express</li><li>Prisma</li><li>AI and LLM APIs</li>
+        </ul>
+      </div>
+      <button class="pause" id="pause" type="button" aria-pressed="false" aria-controls="track">Pause</button>
+    </section>
+
+    <section class="work" id="recent" aria-labelledby="recent-head">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="recent-head">Recent work</h2>
+          <p>Products I built end to end: frontend, APIs, database, AI and deployment.</p>
         </div>
-        <button class="pill" id="pause" type="button" aria-pressed="false" aria-controls="track">pause</button>
+        <div class="bento">
+          <article class="tile tile--lead ticks" data-reveal>
+            <div class="tile-text">
+              <h3>AI booking assistant</h3>
+              <p>Multi-tenant SaaS where an AI tool-calling agent books service appointments over WhatsApp, with hallucination guards, confirmation steps and a scenario test harness.</p>
+              <ul class="tags"><li>Node.js</li><li>Prisma</li><li>WhatsApp API</li><li>LLM</li><li>Stripe</li></ul>
+            </div>
+            <ol class="chat" aria-label="How a booking runs">
+              <li class="msg msg--in">Customer asks for a slot on WhatsApp</li>
+              <li class="msg msg--out">Agent checks the calendar with a tool call</li>
+              <li class="msg msg--in">Customer confirms</li>
+              <li class="msg msg--out msg--done">Booked</li>
+            </ol>
+          </article>
+          <article class="tile ticks" data-reveal>
+            <h3>AI app builder</h3>
+            <p>Turns an idea written in plain words into a project plan, screen designs, a working app, a live deployment and downloadable code.</p>
+            <ol class="flow" aria-label="Builder stages"><li>Idea</li><li>Plan</li><li>Screens</li><li>App</li><li>Live</li><li>Code</li></ol>
+            <ul class="tags"><li>React</li><li>Node.js</li><li>LLM APIs</li><li>CI/CD</li></ul>
+          </article>
+          <article class="tile ticks" data-reveal>
+            <h3>Service price comparison</h3>
+            <p>Postcode search, side-by-side prices and price-drop alerts, with an LLM extracting prices from scraped pages.</p>
+            <ul class="tags"><li>Playwright</li><li>LLM</li><li>Stripe</li></ul>
+          </article>
+          <article class="tile ticks" data-reveal>
+            <h3>Multi-store retail management</h3>
+            <p>Inventory, GST billing, staff attendance and revenue analytics with a mobile app, live for a retail client.</p>
+            <ul class="tags"><li>React</li><li>Node.js</li><li>MySQL</li></ul>
+          </article>
+          <article class="tile ticks" data-reveal>
+            <h3>Shop ordering and stock</h3>
+            <p>Barcode stock, quick billing, expenses, WhatsApp offers and delivery roles for small local shops.</p>
+            <ul class="tags"><li>React</li><li>Node.js</li><li>Prisma</li></ul>
+          </article>
+          <article class="tile ticks" data-reveal>
+            <h3>Property marketplace</h3>
+            <p>Builder projects with maps, filters, galleries and enquiries, plus a multi-tenant engine for builder microsites.</p>
+            <ul class="tags"><li>React</li><li>Node.js</li><li>MySQL</li></ul>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="band" id="experience">
+    <section class="log" id="work" aria-labelledby="log-head">
       <div class="container">
-        <div class="figures reveal">
-          <div><div class="figure"><span data-count="5">5</span><small>+ years</small></div><p>building production web apps in React, TypeScript and Node.js, from frontend to deployment.</p></div>
+        <div class="sec-head">
+          <h2 id="log-head">The commit log, 2017 to now</h2>
+          <p>Source on GitHub, live links where they still run.</p>
         </div>
-        <div class="exp" style="margin-top: var(--section-gap-s)">
-          <div class="exp-meta reveal">
-            <h2>react / full-stack developer</h2>
-            <div class="when">aug 2021 to present</div>
-            <p>Pyramidion Solutions, Chennai (remote)</p>
-          </div>
-          <ul class="spine">
-            <li class="reveal">Build and maintain React and TypeScript frontends for client products.</li>
-            <li class="reveal">Grew from frontend work into full-stack features: Node.js APIs, databases and deployment.</li>
-            <li class="reveal">Worked with Vue.js and Solidity on blockchain-related projects.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="band work" id="recent">
-      <div class="container">
-        <div class="sec-head reveal"><h2>recent work</h2><p>Products I built end to end: frontend, APIs, database, AI and deployment.</p></div>
-        <div class="cards">
-          <article class="card reveal"><span class="kind">ai · whatsapp</span><h3>ai booking assistant</h3><p>Multi-tenant SaaS where an AI tool-calling agent books service appointments over WhatsApp, with hallucination guards, confirmation steps and a scenario test harness.</p><span class="tags"><span>Node.js</span><span>Prisma</span><span>WhatsApp API</span><span>LLM</span><span>Stripe</span></span></article>
-          <article class="card reveal"><span class="kind">ai · product</span><h3>ai app builder</h3><p>Turns an idea written in plain words into a project plan, screen designs, a working app, a live deployment and downloadable code.</p><span class="tags"><span>React</span><span>Node.js</span><span>LLM APIs</span><span>CI/CD</span></span></article>
-          <article class="card reveal"><span class="kind">ai · saas</span><h3>service price comparison</h3><p>Postcode search, side-by-side prices and price-drop alerts, with an LLM extracting prices from scraped pages.</p><span class="tags"><span>Playwright</span><span>LLM</span><span>Stripe</span></span></article>
-          <article class="card reveal"><span class="kind">retail</span><h3>multi-store retail management</h3><p>Inventory, GST billing, staff attendance and revenue analytics with a mobile app, live for a retail client.</p><span class="tags"><span>React</span><span>Node.js</span><span>MySQL</span></span></article>
-          <article class="card reveal"><span class="kind">local commerce</span><h3>shop ordering and stock</h3><p>Barcode stock, quick billing, expenses, WhatsApp offers and delivery roles for small local shops.</p><span class="tags"><span>React</span><span>Node.js</span><span>Prisma</span></span></article>
-          <article class="card reveal"><span class="kind">real estate</span><h3>property marketplace</h3><p>Builder projects with maps, filters, galleries and enquiries, plus a multi-tenant engine for builder microsites.</p><span class="tags"><span>React</span><span>Node.js</span><span>MySQL</span></span></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" id="work">
-      <div class="container">
-        <div class="sec-head reveal"><h2>earlier projects</h2><p>Source on GitHub, live links where they still run.</p></div>
-        <div class="cards cards--two">
-          <article class="card reveal"><span class="yr">2024</span><h3>fullstack setup</h3><p>Ready-to-use bash scripts for setup, database management and testing. On an unsupported OS, run the commands by hand from the script files.</p><span class="links"><a href="https://github.com/SivaPrakasam7/DemoCrypto" target="_blank" rel="noopener">github</a><a href="https://democrypto-7f0f3.web.app" target="_blank" rel="noopener">view</a></span></article>
-          <article class="card reveal"><span class="yr">2022</span><h3>react dev custom components</h3><p>An open-source platform to build web apps faster with pre-built hooks, components and shared logic. Components are independent and reusable.</p><span class="links"><a href="https://dev-reacts.web.app" target="_blank" rel="noopener">view</a></span></article>
-          <article class="card reveal"><span class="yr">2022</span><h3>demo crypto</h3><p>Crypto trade practice platform to learn different trading logics, with Coinbase realtime data from a websocket.</p><span class="links"><a href="https://github.com/SivaPrakasam7/DemoCrypto" target="_blank" rel="noopener">github</a><a href="https://democrypto-7f0f3.web.app" target="_blank" rel="noopener">view</a></span></article>
-          <article class="card reveal"><span class="yr">2021</span><h3>book donation</h3><p>React app to encourage people to donate books, with a views and hooks based structure.</p><span class="links"><a href="https://github.com/CSEKINGS/book-donation-react-ts-web" target="_blank" rel="noopener">github</a><a href="https://bookd-web.herokuapp.com" target="_blank" rel="noopener">view</a></span></article>
-        </div>
-
-        <h2 class="subhead reveal">more on github</h2>
-        <ol class="repos">
-          <li class="repo reveal"><span class="yr">2021</span><h3>book donation backend</h3><span class="stack">NodeJS, Express, Websocket, MongoDB. E-commerce logic and user chat.</span><span class="links"><a href="https://github.com/CSEKINGS/book_donation_backend" target="_blank" rel="noopener">github</a><a href="https://book-donation-api.herokuapp.com" target="_blank" rel="noopener">view</a></span></li>
-          <li class="repo reveal"><span class="yr">2021</span><h3>socialod mern stack</h3><span class="stack">MERN Stack, Mui V4. Recursive search of public social profiles.</span><span class="links"><a href="https://github.com/SivaPrakasam7/SociaLod_MERNStack" target="_blank" rel="noopener">github</a><a href="https://socialod.herokuapp.com" target="_blank" rel="noopener">view</a></span></li>
-          <li class="repo reveal"><span class="yr">2020</span><h3>auflix</h3><span class="stack">Python, Firebase, Web Scraping. Free study material in one site.</span><span class="links"><a href="https://github.com/CSEKINGS/AUFlix" target="_blank" rel="noopener">github</a><span class="off">maintenance</span></span></li>
-          <li class="repo reveal"><span class="yr">now</span><h3>more</h3><span class="stack">Selenium, Shell script, SQL, PHP, Server handling, SSH service</span><span class="links"><a href="https://github.com/sivaprakasam7" target="_blank" rel="noopener">github</a><a href="https://tryhackme.com/p/SivaPrakasam" target="_blank" rel="noopener">tryhackme</a></span></li>
+        <ol class="commits">
+          <li class="commit commit--live" data-reveal>
+            <span class="when">Now</span>
+            <div class="commit-body">
+              <h3>More</h3>
+              <p>Selenium, Shell script, SQL, PHP, Server handling, SSH service.</p>
+              <p class="links"><a href="https://github.com/sivaprakasam7" target="_blank" rel="noopener">GitHub</a><a href="https://tryhackme.com/p/SivaPrakasam" target="_blank" rel="noopener">TryHackMe</a></p>
+            </div>
+          </li>
+          <li class="commit" data-reveal>
+            <span class="when">2024</span>
+            <div class="commit-body">
+              <h3>Fullstack setup</h3>
+              <p>Ready-to-use bash scripts for setup, database management and testing. On an unsupported OS, run the commands by hand from the script files.</p>
+              <p class="links"><a href="https://github.com/SivaPrakasam7/DemoCrypto" target="_blank" rel="noopener">GitHub</a><a href="https://democrypto-7f0f3.web.app" target="_blank" rel="noopener">View</a></p>
+            </div>
+          </li>
+          <li class="commit" data-reveal>
+            <span class="when">2022</span>
+            <div class="commit-body">
+              <h3>React dev custom components</h3>
+              <p>An open-source platform to build web apps faster with pre-built hooks, components and shared logic. Components are independent and reusable.</p>
+              <p class="links"><a href="https://dev-reacts.web.app" target="_blank" rel="noopener">View</a></p>
+            </div>
+          </li>
+          <li class="commit" data-reveal>
+            <span class="when">2022</span>
+            <div class="commit-body">
+              <h3>Demo crypto</h3>
+              <p>Crypto trade practice platform to learn different trading logics, with Coinbase realtime data from a websocket.</p>
+              <p class="links"><a href="https://github.com/SivaPrakasam7/DemoCrypto" target="_blank" rel="noopener">GitHub</a><a href="https://democrypto-7f0f3.web.app" target="_blank" rel="noopener">View</a></p>
+            </div>
+          </li>
+          <li class="commit commit--major" id="experience" data-reveal>
+            <span class="when">Aug 2021</span>
+            <div class="commit-body">
+              <h3>React / full-stack developer, Pyramidion Solutions</h3>
+              <p class="muted">Chennai (remote), Aug 2021 to present</p>
+              <ul class="bullets">
+                <li>Build and maintain React and TypeScript frontends for client products.</li>
+                <li>Grew from frontend work into full-stack features: Node.js APIs, databases and deployment.</li>
+                <li>Worked with Vue.js and Solidity on blockchain-related projects.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="commit" data-reveal>
+            <span class="when">2021</span>
+            <div class="commit-body">
+              <h3>Book donation</h3>
+              <p>React app to encourage people to donate books, with a views and hooks based structure.</p>
+              <p class="links"><a href="https://github.com/CSEKINGS/book-donation-react-ts-web" target="_blank" rel="noopener">GitHub</a><a href="https://bookd-web.herokuapp.com" target="_blank" rel="noopener">View</a></p>
+            </div>
+          </li>
+          <li class="commit" data-reveal>
+            <span class="when">2021</span>
+            <div class="commit-body">
+              <h3>Book donation backend</h3>
+              <p>NodeJS, Express, Websocket, MongoDB. E-commerce logic and user chat.</p>
+              <p class="links"><a href="https://github.com/CSEKINGS/book_donation_backend" target="_blank" rel="noopener">GitHub</a><a href="https://book-donation-api.herokuapp.com" target="_blank" rel="noopener">View</a></p>
+            </div>
+          </li>
+          <li class="commit" data-reveal>
+            <span class="when">2021</span>
+            <div class="commit-body">
+              <h3>SociaLod MERN stack</h3>
+              <p>MERN Stack, Mui V4. Recursive search of public social profiles.</p>
+              <p class="links"><a href="https://github.com/SivaPrakasam7/SociaLod_MERNStack" target="_blank" rel="noopener">GitHub</a><a href="https://socialod.herokuapp.com" target="_blank" rel="noopener">View</a></p>
+            </div>
+          </li>
+          <li class="commit" data-reveal>
+            <span class="when">2020</span>
+            <div class="commit-body">
+              <h3>AUFlix</h3>
+              <p>Python, Firebase, Web Scraping. Free study material in one site.</p>
+              <p class="links"><a href="https://github.com/CSEKINGS/AUFlix" target="_blank" rel="noopener">GitHub</a><span class="off">Maintenance</span></p>
+            </div>
+          </li>
+          <li class="commit commit--major" data-reveal>
+            <span class="when">2017</span>
+            <div class="commit-body">
+              <h3>Bachelor of Computer Science Engineering</h3>
+              <p class="muted">Arasu Engineering College, 2017 to 2021</p>
+              <p>Self-directed learning through online resources such as YouTube, and TryHackMe.</p>
+            </div>
+          </li>
         </ol>
       </div>
     </section>
 
-    <section class="band" id="services">
+    <section class="services" id="services" aria-labelledby="services-head">
       <div class="container">
-        <div class="sec-head reveal"><h2>services</h2><p>Three ways to work together.</p></div>
-        <div class="cards">
-          <article class="card reveal"><h3>ai integration</h3><p>Add AI features to your web app with LLM APIs: smart search, content generation and assistants built into your product.</p></article>
-          <article class="card reveal"><h3>hire me</h3><p>I provide my best with your team. You can also verify my resume. Let me help you.</p></article>
-          <article class="card reveal"><h3>web development</h3><p>Already chosen a theme? Send it to me. If not, no problem, we’ll discuss your thoughts. I can help with portfolios and other web apps based on your requirements.</p></article>
+        <div class="sec-head">
+          <h2 id="services-head">Three ways to work together</h2>
         </div>
-      </div>
-    </section>
-
-    <section class="band work" id="skills">
-      <div class="container two">
-        <div class="reveal">
-          <h2>education</h2>
-          <p><strong>Bachelor of Computer Science Engineering</strong>, 2017 to 2021</p>
-          <p class="meta">Arasu Engineering College</p>
+        <div class="trio">
+          <article class="service ticks" data-reveal><h3>AI integration</h3><p>Add AI features to your web app with LLM APIs: smart search, content generation and assistants built into your product.</p></article>
+          <article class="service ticks" data-reveal><h3>Hire me</h3><p>I provide my best with your team. You can also verify my resume. Let me help you.</p></article>
+          <article class="service ticks" data-reveal><h3>Web development</h3><p>Already chosen a theme? Send it to me. If not, no problem, we’ll discuss your thoughts. I can help with portfolios and other web apps based on your requirements.</p></article>
         </div>
-        <div class="reveal">
-          <h2>learning</h2>
-          <p>Self-directed learning through online resources such as YouTube, and TryHackMe.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="record" id="contact">
-      <div class="container">
-        <div class="reveal">
-          <h2>let’s build it</h2>
-          <div class="actions">
-            <a class="btn btn--primary" href="mailto:prakasams22@gmail.com">mail me</a>
-            <a class="btn btn--secondary" href="assets/siva-prakasam-resume.pdf" download>get resume</a>
-            <a class="btn btn--secondary" href="https://wa.me/916382657699" target="_blank" rel="noopener">whatsapp</a>
-          </div>
-        </div>
-        <ul class="contact-list reveal">
-          <li><span>email</span><a href="mailto:prakasams22@gmail.com">prakasams22@gmail.com</a></li>
-          <li><span>phone</span><a href="tel:+916382657699">+91 63826 57699</a></li>
-          <li><span>github</span><a href="https://github.com/SivaPrakasam7" target="_blank" rel="noopener">github.com/SivaPrakasam7</a></li>
-          <li><span>linkedin</span><a href="https://www.linkedin.com/in/siva-prakasam" target="_blank" rel="noopener">linkedin.com/in/siva-prakasam</a></li>
-          <li><span>tryhackme</span><a href="https://tryhackme.com/p/SivaPrakasam" target="_blank" rel="noopener">tryhackme.com/p/SivaPrakasam</a></li>
-        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="foot"><div class="container"><span>© 2026 Siva Prakasam</span><span>Kumbakonam, Tamil Nadu</span></div></footer>
+  <footer class="close" id="contact">
+    <div class="container close-grid">
+      <div>
+        <h2>Let’s build it.</h2>
+        <div class="actions">
+          <a class="btn btn--primary" href="mailto:prakasams22@gmail.com">Mail me</a>
+          <a class="btn btn--line" href="assets/siva-prakasam-resume.pdf" download>Get resume</a>
+          <a class="btn btn--line" href="https://wa.me/916382657699" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <dl class="contact-list">
+        <div><dt>Email</dt><dd><a href="mailto:prakasams22@gmail.com">prakasams22@gmail.com</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+916382657699">+91 63826 57699</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/SivaPrakasam7" target="_blank" rel="noopener">github.com/SivaPrakasam7</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/siva-prakasam" target="_blank" rel="noopener">linkedin.com/in/siva-prakasam</a></dd></div>
+        <div><dt>TryHackMe</dt><dd><a href="https://tryhackme.com/p/SivaPrakasam" target="_blank" rel="noopener">tryhackme.com/p/SivaPrakasam</a></dd></div>
+      </dl>
+    </div>
+    <div class="container colophon"><span>© 2026 Siva Prakasam</span><span>Kumbakonam, Tamil Nadu</span></div>
+  </footer>
 
   <script src="app.js"></script>
-  <script src="globe.js"></script>
-  <script>
-    (function () {
-      var b = document.getElementById('pause'), t = document.getElementById('track');
-      b.addEventListener('click', function () {
-        var p = b.getAttribute('aria-pressed') === 'true';
-        b.setAttribute('aria-pressed', String(!p));
-        b.textContent = p ? 'pause' : 'play';
-        t.dataset.paused = String(!p);
-      });
-    })();
-  </script>
 </body>
 </html>
